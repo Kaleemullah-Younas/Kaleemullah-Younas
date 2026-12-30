@@ -150,7 +150,8 @@ I've built 80+ projects over the past three years, worked with clients (100+) ac
 
 <div>
 <small>
-In verdict, publish soon...
+➥ "Explainable AI-Based Decision Model for ECG Data in Cardiac Disorder Detection" 2026 21st International Conference on Emerging Technologies (ICET), DOI: 10.1109/ICET72797.2026.11846791. Publisher: IEEE <br/>
+« More upcoming »
 </small>
 </div>
 
