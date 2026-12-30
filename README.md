@@ -21,7 +21,7 @@ I've built 80+ projects over the past three years, worked with clients (100+) ac
 - Co-Founder of the software development agency <a href="https://jitterstack.com/">JitterStack</a>, leading technical and financial operations as CTO, CFO, and Senior AI Engineer. <br>
 - Help businesses in healthcare, fintech, edtech, real-estate and legal boost revenue by integrating practical AI across their platforms. <br>
 - Exploring multimodal models, Agentic AI, RAG, and AGI new approaches to building reliable AI systems. <br>
-- Still reading <i><b>Attention Is All You Need</b></i>. Nine years (less than a decade) later, apparently attention is still all I need... plus GPUs, datasets, and a questionable amount of coffee. 😭<br>
+- Still reading <i><b>Attention Is All You Need</b></i>. A Decade later, apparently attention is still all I need... plus GPUs, datasets, and a questionable amount of coffee. 😭<br>
 </small>
 </div>
 
